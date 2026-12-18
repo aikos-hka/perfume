@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Интрига дьявола — аромат</title>
+  <meta name="description" content="Интрига дьявола (Devil’s Intrigue) — аромат о контрасте света и тени.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="site-header">
+    <div class="header-inner">
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О аромате</a>
+        <a href="#notes">Ноты</a>
+        <a href="#chords">Аккорды</a>
+        <a href="#ritual">Ритуал</a>
+      </nav>
+      <a href="#top" class="logo" aria-label="Интрига дьявола — на главную">Интрига дьявола</a>
+      <div class="header-icons">
+        <button class="icon-btn" id="searchBtn" type="button" aria-label="Подбор аромата">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>
+        </button>
+        <button class="icon-btn" id="cartBtn" type="button" aria-label="Моя заявка">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+          <span class="badge" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow">Devil’s Intrigue · Haute Fragrance Company · 2018</p>
+        <h1 id="hero-title">Интрига<br><em>дьявола</em></h1>
+        <p class="subtitle">Там, где свет встречается с тенью, начинается игра.</p>
+        <p class="lead">Аромат о двойственности: светлый османтус и цветок апельсина спорят с тёплым сандалом, ванилью и мускусной древесиной. Не признание и не тайна — а то и другое сразу.</p>
+        <a href="#about" class="btn">Исследовать аромат</a>
+
+        <ol class="scale" aria-label="Ключевые грани аромата">
+          <li><a href="#chords"><span>Пудра</span></a></li>
+          <li><a href="#chords"><span>Сандал</span></a></li>
+          <li><a href="#chords"><span>Белые цветы</span></a></li>
+          <li><a href="#chords"><span>Ваниль</span></a></li>
+          <li><a href="#chords"><span>Мускус</span></a></li>
+        </ol>
+      </div>
+      <div class="hero-media">
+        <div class="slot" data-slot="hero"></div>
+      </div>
+    </section>
+
+    <!-- 01 КОНТРАСТ -->
+    <section class="section" id="about" aria-labelledby="contrast-title">
+      <div class="section-head">
+        <p class="section-num">01 / Контраст</p>
+        <h2 id="contrast-title">Две стороны <em>одного</em> флакона</h2>
+        <p class="section-lead">Свет — это османтус, белый чай и нежность белых цветов. Тень — это сандал, ваниль и мускусная древесина. «Интрига дьявола» не выбирает: она заставляет почувствовать обе стороны.</p>
+      </div>
+      <div class="grid-3">
+        <div class="slot" data-slot="contrast-1"></div>
+        <div class="slot" data-slot="contrast-2"></div>
+        <div class="slot" data-slot="contrast-3"></div>
+      </div>
+    </section>
+
+    <!-- 02 ПУТЕШЕСТВИЕ -->
+    <section class="section section-dark" id="notes" aria-labelledby="journey-title">
+      <div class="section-head">
+        <p class="section-num">02 / Путешествие в трёх актах</p>
+        <h2 id="journey-title">Пирамида <em>аромата</em></h2>
+      </div>
+      <div class="grid-3 cards">
+
+        <article class="card">
+          <div class="slot" data-slot="note-top"></div>
+          <p class="card-act">Акт I · Верхние ноты</p>
+          <h3>Искра</h3>
+          <p>Светлое, чуть дерзкое начало: сладкий османтус и прохладный белый чай.</p>
+          <button class="plus" type="button" aria-expanded="false" aria-controls="d1">
+            <span class="plus-icon" aria-hidden="true"></span><span class="plus-text">Подробнее</span>
+          </button>
+          <div class="details" id="d1"><div><p>Османтус и белый чай. Мягкое чайно-цветочное открытие с тёплым фруктовым оттенком.</p></div></div>
+        </article>
+
+        <article class="card">
+          <div class="slot" data-slot="note-heart"></div>
+          <p class="card-act">Акт II · Сердце</p>
+          <h3>Соблазн</h3>
+          <p>Цветок апельсина и сандал: нежность белых цветов, согретая деревом.</p>
+          <button class="plus" type="button" aria-expanded="false" aria-controls="d2">
+            <span class="plus-icon" aria-hidden="true"></span><span class="plus-text">Подробнее</span>
+          </button>
+          <div class="details" id="d2"><div><p>Цветок апельсина и сандал. Пудровый, кремовый центр аромата, который раскрывается после первых минут.</p></div></div>
+        </article>
+
+        <article class="card">
+          <div class="slot" data-slot="note-base"></div>
+          <p class="card-act">Акт III · База</p>
+          <h3>Тень</h3>
+          <p>Тёплый, мягкий, обволакивающий шлейф: ваниль, древесные ноты и кашмеран.</p>
+          <button class="plus" type="button" aria-expanded="false" aria-controls="d3">
+            <span class="plus-icon" aria-hidden="true"></span><span class="plus-text">Подробнее</span>
+          </button>
+          <div class="details" id="d3"><div><p>Ваниль, древесные ноты и кашмеран — мускусно-древесная нота с тёплым, чуть пряным оттенком. Остаётся на коже надолго.</p></div></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 03 АККОРДЫ -->
+    <section class="section" id="chords" aria-labelledby="chords-title">
+      <div class="section-head">
+        <p class="section-num">03 / Аккорды и характер</p>
+        <h2 id="chords-title">Из чего собран <em>характер</em></h2>
+      </div>
+      <div class="chords-layout">
+        <div class="slot" data-slot="bottle"></div>
+        <div>
+          <p class="section-lead">Отметьте, какие аккорды вам уже знакомы, а какие хочется попробовать. Выбор сохранится в этом браузере.</p>
+          <ul class="chord-list" id="chordList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- БАННЕР / ФОРМА -->
+    <section class="banner" id="ritual" aria-labelledby="banner-title">
+      <div class="banner-inner">
+        <div class="banner-text">
+          <p class="section-num">04 / Ритуал</p>
+          <h2 id="banner-title">Войдите в игру <em>первыми</em></h2>
+          <p>Оставьте заявку на отливант или ранний доступ к флакону. Мы свяжемся с вами лично.</p>
+
+          <form class="form" id="requestForm" novalidate>
+            <label>Ваше имя
+              <input type="text" name="name" autocomplete="name" required placeholder="Анна">
+            </label>
+            <label>Телефон или Telegram
+              <input type="text" name="contact" required placeholder="+996 … или @username">
+            </label>
+            <label>Что вас интересует
+              <select name="type">
+                <option>Отливант 5 мл</option>
+                <option>Отливант 10 мл</option>
+                <option>Ранний доступ к флакону</option>
+              </select>
+            </label>
+            <label class="check">
+              <input type="checkbox" name="agree" required>
+              <span>Согласна на обработку контактных данных</span>
+            </label>
+            <p class="form-error" id="formError" role="alert" hidden></p>
+            <button class="btn btn-light" type="submit">Оставить заявку</button>
+          </form>
+        </div>
+        <div class="slot" data-slot="banner"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#top" class="logo">Интрига дьявола</a>
+      <nav class="footer-nav" aria-label="Навигация в футере">
+        <a href="#about">О аромате</a>
+        <a href="#notes">Ноты</a>
+        <a href="#chords">Аккорды</a>
+        <a href="#ritual">Ритуал</a>
+      </nav>
+      <p class="copy">© <span id="year"></span> Devil’s Intrigue. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО -->
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="modalClose" aria-label="Закрыть">×</button>
+    <h3 id="modalTitle"></h3>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <!-- РЕЖИМ ФОТО (свёрнут по умолчанию) -->
+  <div class="photo-tool">
+    <button class="photo-toggle" id="photoToggle" type="button" aria-pressed="false">
+      <span class="dot" aria-hidden="true"></span> Режим фото
+    </button>
+    <div class="photo-panel" id="photoPanel" hidden>
+      <p>Нажмите «Загрузить фото» на любом слоте — снимок появится только для предпросмотра. Чтобы закрепить, впишите путь в <code>MEDIA_SLOTS</code> в файле <code>script.js</code>.</p>
+      <button type="button" class="link-btn" id="photoReset">Сбросить предпросмотр</button>
+    </div>
+  </div>
+  <input type="file" id="fileInput" accept="image/*" hidden>
+
+  <script src="script.js"></script>
+</body>
+</html>
